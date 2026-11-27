@@ -1,10 +1,10 @@
 # Hi, I’m Ashok Allu
 
-I’m a **Senior Technical Lead at Coforge** with 11+ years of software engineering experience. I work on Unity Learn and its education products, building backend services in **Go**, web applications in **TypeScript and Next.js**, and production infrastructure on **Google Cloud**.
+I’m a software engineer focused on backend services in **Go**, web applications with **TypeScript and Next.js**, and cloud infrastructure on **Google Cloud**.
 
 ## What I do
 
-- Build REST APIs and lead authentication migrations. On Unity Learn, I bridged legacy sign-in into the new platform with zero downtime.
+- Build REST APIs and work on OAuth 2.0, OpenID Connect, and authentication migrations.
 - Operate cloud services, investigate production incidents, and build release checks that engineers can run locally and in CI.
 - Review architecture, maintain repositories, and mentor engineers through onboarding and code reviews.
 
